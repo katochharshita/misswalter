@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img" aria-label="Profile placeholder">
-  <defs><linearGradient id="p" x1="0" x2="1"><stop offset="0" stop-color="#ffe3cf"/><stop offset="1" stop-color="#fbd7e7"/></linearGradient></defs>
-  <rect width="640" height="640" rx="40" fill="url(#p)"/>
-  <circle cx="320" cy="260" r="120" fill="#fff" opacity="0.9"/>
-  <rect x="170" y="408" width="300" height="130" rx="65" fill="#fff" opacity="0.9"/>
-  <text x="125" y="586" font-family="Nunito, sans-serif" font-size="36" fill="#7d3a72" font-weight="800">Replace with actual photo</text>
-</svg>

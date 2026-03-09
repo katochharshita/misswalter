@@ -9,29 +9,44 @@ const QUIZ_UNLOCK_KEY = 'missWalterPrizeUnlocked';
 
 const QUIZ_QUESTIONS = [
   {
-    q: 'What usually happens when Miss Walter says “I\'m coming in 5 minutes”?',
-    options: ['Arrival after a cinematic delay', 'She teleports instantly', 'Time itself pauses'],
-    answer: 0
+    q: '1) Which fruit does Walter offer when you visit her place?',
+    options: ['a) Coconut', 'b) Mehnat ka phal', 'c) Aasan bhasha mein Orange', 'd) Mandarin'],
+    answer: 3
   },
   {
-    q: 'What is Miss Walter’s top superpower?',
-    options: ['Turning chaos into a color-coded plan', 'Talking to pigeons', 'Predicting stock markets'],
-    answer: 0
+    q: '2) Rowdy Walter’s response when you tease her?',
+    options: ['a) aye', 'b) ayee', 'c) aayyeee', 'd) AAAAYYYYEEEE'],
+    answer: 3
   },
   {
-    q: 'What is the premium Miss Walter feature?',
-    options: ['Advice + roast combo pack', 'Silent mode forever', 'Auto-canceling all plans'],
-    answer: 0
+    q: '3) How do you inform Walter that you are visiting her?',
+    options: [
+      'a) Text her and wait 45 years',
+      "b) Call her and remind yourself you're all lonely in life",
+      'c) Send a pigeon',
+      'd) Just go uninvited and be a welcomed trouble'
+    ],
+    answer: 3
   },
   {
-    q: 'Correct use-case for advice mode?',
-    options: ['Any life mess between 2% and 100% panic', 'Choosing random lottery numbers', 'Fixing Wi-Fi router firmware'],
-    answer: 0
+    q: "4) What's the most effective way to count your calories?",
+    options: ['a) Fitness calendar', 'b) Apple watch', 'c) Chatgpt', 'd) Just tell Walter and get those instant reminders'],
+    answer: 3
   },
   {
-    q: 'Which service best describes her energy?',
-    options: ['Professional best-friend operations', 'Part-time astronaut chef', 'Underground detective magician'],
-    answer: 0
+    q: '5) Things that can be used as a toothpaste according to Walter?',
+    options: ['a) Toothpaste', 'b) Alcohol', 'c) Protein Powder', 'd) Ointment'],
+    answer: 3
+  },
+  {
+    q: '6) Walter knows the best. Yet,',
+    options: [
+      'a) On bad days, we are all a call away',
+      "b) She's always allowed to rant and be bitchy and whiny just like the rest of us",
+      "c) She doesn't avoid too much wine in Parades",
+      'd) All of the above'
+    ],
+    answer: 3
   }
 ];
 
@@ -135,7 +150,47 @@ function guardPrizeAccess() {
   }
 }
 
+function setupPrizeGiftActions() {
+  if (document.body.dataset.page !== 'prize') return;
+  const gift3Btn = document.getElementById('gift3Btn');
+  if (!gift3Btn) return;
+
+  function showCenteredGiftPop(message) {
+    let popup = document.getElementById('giftPop');
+    if (!popup) {
+      popup = document.createElement('div');
+      popup.id = 'giftPop';
+      popup.className = 'gift-pop';
+      popup.innerHTML = `
+        <div class="gift-pop-card">
+          <img id="giftPopImage" class="gift-pop-image" src="" alt="Suitcase full of love photo" />
+          <div id="giftPopText"></div>
+          <button type="button" class="gift-pop-close" id="giftPopClose">Close</button>
+        </div>
+      `;
+      document.body.appendChild(popup);
+
+      const closeBtn = document.getElementById('giftPopClose');
+      closeBtn?.addEventListener('click', () => popup.classList.remove('show'));
+      popup.addEventListener('click', (event) => {
+        if (event.target === popup) popup.classList.remove('show');
+      });
+    }
+
+    const textEl = document.getElementById('giftPopText');
+    const imageEl = document.getElementById('giftPopImage');
+    if (textEl) textEl.textContent = message;
+    if (imageEl) imageEl.src = 'assets/images/Suitcase_Full_of_Love.JPG';
+    popup.classList.add('show');
+  }
+
+  gift3Btn.addEventListener('click', () => {
+    showCenteredGiftPop('A Suitcase full of Love <3');
+  });
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   renderQuiz();
   guardPrizeAccess();
+  setupPrizeGiftActions();
 });

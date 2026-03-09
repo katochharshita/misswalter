@@ -5,7 +5,7 @@
   This is frontend-only protection for a cute birthday surprise.
 */
 
-const MEMORY_PASSWORD = 'walter31'; // [Change password here]
+const MEMORY_PASSWORD = 'enthooo'; // [Change password here]
 const MEMORY_UNLOCK_KEY = 'missWalterMemoryUnlocked';
 
 function setupMemoryGate() {

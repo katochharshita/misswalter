@@ -11,7 +11,7 @@
   <title>MISS WALTER | Breaking Birthday News</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body data-page="home">
@@ -27,13 +27,14 @@
             <p>Global experts remain confused. Local besties remain unsurprised.</p>
             <p><b>Headline:</b> "Local icon successfully completed another orbit around the sun with elevated charm and expert-level advice-giving."
             </p>
-            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;">
-              <a class="btn" href="quiz.html">Take Verification Quiz</a>
-              <a class="btn secondary" href="messages.html">Open Message Vault</a>
-              <button class="btn secondary" id="secretSparkle" type="button">Trigger Tiny Confetti</button>
-            </div>
           </div>
-          <img src="assets/images/hero-news.svg" alt="Birthday breaking news illustration placeholder" />
+          <div class="hero-news-card">
+            <span class="hero-news-badge">BREAKING NEWS</span>
+            <h3 class="hero-news-title">MISS WALTER</h3>
+            <p class="hero-news-sub">Official Birthday Broadcast</p>
+            <img class="hero-sticker" src="assets/images/bosslady.png" alt="Boss lady sticker" />
+            <div class="hero-photo-slot" aria-hidden="true"></div>
+          </div>
         </div>
       </section>
 
@@ -50,37 +51,13 @@
         </p>
       </section>
 
-      <section class="section grid three">
-        <article class="card fade-up">
-          <h3>Today’s Top Facts</h3>
-          <ul>
-            <li>Friendship rating: undefeated.</li>
-            <li>Advice quality: suspiciously accurate.</li>
-            <li>Charm output: above legal limits.</li>
-          </ul>
-        </article>
-        <article class="card fade-up">
-          <h3>Emergency Metrics</h3>
-          <ul>
-            <li>Chaos converted to order: 96%</li>
-            <li>Dance reel readiness: always on</li>
-            <li>Bestie hotline uptime: 24/7*</li>
-          </ul>
-        </article>
-        <article class="card fade-up">
-          <h3>Public Response</h3>
-          <p>People are celebrating by sending love, snacks, and very dramatic birthday notifications.</p>
-          <a class="btn secondary" href="shop.html">Browse Walter Services</a>
-        </article>
-      </section>
-
-      <section class="section card certificate fade-up">
-        <span class="badge">Official Document</span>
-        <h2>Official Birthday Recognition Certificate</h2>
-        <p><strong>MISS WALTER</strong></p>
-        <p>Completed another year of being iconic.</p>
-        <p>Issued by the International Council of Best Friends.</p>
-        <div class="seal">CERTIFIED</div>
+      <section class="section card certificate fade-up" id="certificateCard">
+        <div class="certificate-frame">
+          <img id="certificatePreview" class="certificate-photo" src="" alt="Official birthday certificate preview" />
+        </div>
+        <div style="margin-top:14px;">
+          <button class="btn" id="downloadCertificate" type="button">Download Certificate</button>
+        </div>
       </section>
     </div>
   </main>
