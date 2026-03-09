@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420" role="img" aria-label="Suitcase placeholder">
+  <rect width="600" height="420" rx="24" fill="#ecdeff"/>
+  <rect x="120" y="130" width="360" height="220" rx="28" fill="#7d3a72"/>
+  <rect x="240" y="92" width="120" height="52" rx="20" fill="#6a245b"/>
+  <rect x="280" y="200" width="40" height="80" rx="12" fill="#fbd7e7"/>
+  <text x="143" y="382" font-family="Nunito, sans-serif" font-size="34" fill="#5f3b7a" font-weight="800">Suitcase placeholder</text>
+</svg>

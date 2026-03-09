@@ -1,0 +1,45 @@
+<!doctype html>
+<!--
+  MISS WALTER - MEMORY GATE PAGE
+  Change password in assets/js/memory-gate.js -> MEMORY_PASSWORD.
+  Hint text below can also be customized.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MISS WALTER | Memory Archive Gate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="memories">
+  <header id="site-header"></header>
+
+  <main class="page">
+    <div class="container">
+      <section class="hero fade-up">
+        <span class="badge">Locked Archive</span>
+        <h1>Confidential Memory Archive</h1>
+        <p>Only trusted friends may enter.</p>
+        <p>Enter the secret password to unlock the memory lane.</p>
+      </section>
+
+      <section class="section card fade-up">
+        <form id="memoryGateForm" class="gate-form" autocomplete="off">
+          <label for="memoryPassword"><b>Password</b></label>
+          <input id="memoryPassword" type="password" placeholder="Enter secret password" required />
+          <input type="submit" value="Unlock Memories" />
+          <p class="hint">Hint: Try a combo based on name + age (example style: walter31).</p>
+          <p id="memoryError" style="color:#a02d52;margin:0;"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/memory-gate.js"></script>
+</body>
+</html>

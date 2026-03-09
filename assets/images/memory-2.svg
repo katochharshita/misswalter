@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-label="Memory 2 placeholder">
+  <defs>
+    <linearGradient id="m2" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffd8e8"/>
+      <stop offset="1" stop-color="#ffe7c9"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#m2)"/>
+  <circle cx="90" cy="80" r="28" fill="#ffffff" opacity="0.55"/>
+  <circle cx="390" cy="280" r="38" fill="#ffffff" opacity="0.4"/>
+  <text x="44" y="174" font-family="Nunito, sans-serif" font-size="36" fill="#7d3a72" font-weight="800">Memory 2</text>
+  <text x="44" y="214" font-family="Nunito, sans-serif" font-size="20" fill="#5b4a68">Replace with real image</text>
+</svg>
