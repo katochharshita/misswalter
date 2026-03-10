@@ -75,6 +75,23 @@ Happy Birthday! 🎂`
     label: 'Extended Roommate Dispatch',
     preview: 'Walter knows it all — wisdom hotline and wine talk headquarters.',
     full: `Dear Walter, I know I often say "Walter knows its all", and when I need help Ik she always does know the way to help me out. You're always there for us listening to us, but babe today all I want to say is, even if sometimes you don't know the right way, I think it's cool. Ik you, and Ik you would find a way out of stuff. You are annoyingly perfect, sometime it hurts I can't find ways to tease you cause you are too perfect for me to mock you. But just at the same time you are in your ways imperfect and that makes you so human and alive, that it feels home. I love you so much! and will always do and I am just grateful I have you in my life❤️ To much more random visits, wine talks, random plans and clean tables. Yours Extended Roomate`
+  },
+  {
+    from: 'Noor',
+    label: 'Advice Department Regular',
+    preview: 'Noor: From life advice to thesis talks — Walter always has the answer.',
+    full: `Happyyy Birthday Dearr Misss Walter!
+
+It’s always been such a pleasure spending time with you. It always feels super comforting talking to you about anything.
+Discussing about personal problems on the italyy tripp, talking to you about different hiwi opportunities i was trying out, thesis too, life in general….i think almost everything there is to discuss about, i knew miss walter gives solid advice! 😊
+
+What i absolutely loveeeee about you though is how you’re looking after everyone. Observant and caring. Making sure everyone’s having a good time, no one’s alone or upset or lost in thought.
+First time in Berlin, when you were constantly making sure I was feeling fine.
+That felt so special…and from then on, this is something i’d notice at any/every gathering.
+
+It makes you a super special and kind human being 😘
+
+Alsooooooo missss coming over to your place uninvited with katoch n pooja 😭🤓✨`
   }
 ];
 
